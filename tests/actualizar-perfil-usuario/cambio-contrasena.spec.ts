@@ -1,5 +1,5 @@
-// 7
-// npx playwright test e2e/actualizar-perfil-usuario/cambio-contrasena.spec.ts --project=chromium --headed
+// EXTRA
+// npx playwright test tests/actualizar-perfil-usuario/cambio-contrasena.spec.ts --project=chromium --headed
 
 //IMPORTANTE SI SE EJECUTA ESTE CODIGO DEBERA DE REGRESAR LA CONTRASEÑA ORIGINAL QUE ES TestUMG100.. PARA QUE NO HAYA PROBLEMAS CON LOS DEMAS TESTS
 

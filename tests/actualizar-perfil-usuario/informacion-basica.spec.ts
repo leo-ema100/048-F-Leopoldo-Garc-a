@@ -1,5 +1,5 @@
-//1
-// npx playwright test e2e/actualizar-perfil-usuario/informacion-basica.spec.ts --project=chromium --headed
+//ID -C1
+// npx playwright test tests/actualizar-perfil-usuario/informacion-basica.spec.ts --project=chromium --headed
 import { test, expect } from "@playwright/test";
 
 test("Actualizar perfil de usuario y verificar mensaje de éxito o error", async ({ page }) => {

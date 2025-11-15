@@ -1,5 +1,5 @@
-//6
-// npx playwright test e2e/actualizar-perfil-usuario/validar-campos-vacios.spec.ts --project=chromium --headed
+// ID H1
+// npx playwright test tests/actualizar-perfil-usuario/validar-campos-vacios.spec.ts --project=chromium --headed
 
 import { test, expect } from "@playwright/test";
 

@@ -1,5 +1,5 @@
-// 4
-// npx playwright test e2e/actualizar-perfil-usuario/textarea-limite.spec.ts --project=chromium --headed
+// ID C3
+// npx playwright test tests/actualizar-perfil-usuario/textarea-limite.spec.ts --project=chromium --headed
 
 import { test, expect } from "@playwright/test";
 

@@ -1,5 +1,5 @@
-// 3
-// npx playwright test e2e/actualizar-perfil-usuario/validar-campo-edad.spec.ts --project=chromium --headed
+// ID - C2.1
+// npx playwright test tests/actualizar-perfil-usuario/validar-campo-edad.spec.ts --project=chromium --headed
 import { test, expect } from "@playwright/test";
 
 test("Verificar validación del campo 'Age' (solo números permitidos)", async ({ page }) => {

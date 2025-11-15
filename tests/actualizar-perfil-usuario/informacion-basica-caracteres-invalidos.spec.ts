@@ -1,5 +1,5 @@
-// 2 
-// npx playwright test e2e/actualizar-perfil-usuario/informacion-basica-caracteres-invalidos.spec.ts --project=chromium --headed
+// ID C2  #FALLO
+// npx playwright test tests/actualizar-perfil-usuario/informacion-basica-caracteres-invalidos.spec.ts --project=chromium --headed
 import { test, expect } from "@playwright/test";
 
 test("Verificar que no se puede actualizar el perfil con números, caracteres especiales o combinación en First Name y Last Name", async ({ page }) => {

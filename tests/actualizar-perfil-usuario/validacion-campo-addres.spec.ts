@@ -1,5 +1,5 @@
-// 5
-// npx playwright test e2e/actualizar-perfil-usuario/validacion-campo-addres.spec.ts --project=chromium --headed
+// ID C2.2   #FALLO
+// npx playwright test tests/actualizar-perfil-usuario/validacion-campo-addres.spec.ts --project=chromium --headed
 
 import { test, expect } from "@playwright/test";
 
